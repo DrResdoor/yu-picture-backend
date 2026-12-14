@@ -1,4 +1,4 @@
-package generator.mapper;
+package com.yupi.yupicturebackend.mapper;
 
 import com.yupi.yupicturebackend.model.entity.User;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
